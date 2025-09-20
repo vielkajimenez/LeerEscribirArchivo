@@ -1,0 +1,29 @@
+c:\users\jvaldez.laboratory\documents\visual studio 2012\Projects\prjLeerEscribirArchivo\prjLeerEscribirArchivo\bin\Debug\prjLeerEscribirArchivo.exe.config
+c:\users\jvaldez.laboratory\documents\visual studio 2012\Projects\prjLeerEscribirArchivo\prjLeerEscribirArchivo\bin\Debug\prjLeerEscribirArchivo.exe
+c:\users\jvaldez.laboratory\documents\visual studio 2012\Projects\prjLeerEscribirArchivo\prjLeerEscribirArchivo\bin\Debug\prjLeerEscribirArchivo.pdb
+c:\users\jvaldez.laboratory\documents\visual studio 2012\Projects\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.csprojResolveAssemblyReference.cache
+c:\users\jvaldez.laboratory\documents\visual studio 2012\Projects\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.Form1.resources
+c:\users\jvaldez.laboratory\documents\visual studio 2012\Projects\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.Properties.Resources.resources
+c:\users\jvaldez.laboratory\documents\visual studio 2012\Projects\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.csproj.GenerateResource.Cache
+c:\users\jvaldez.laboratory\documents\visual studio 2012\Projects\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.exe
+c:\users\jvaldez.laboratory\documents\visual studio 2012\Projects\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.pdb
+C:\Users\TEMP.LABORATORY.001\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\bin\Debug\prjLeerEscribirArchivo.exe.config
+C:\Users\TEMP.LABORATORY.001\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.exe
+C:\Users\TEMP.LABORATORY.001\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.pdb
+C:\Users\TEMP.LABORATORY.001\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\bin\Debug\prjLeerEscribirArchivo.exe
+C:\Users\TEMP.LABORATORY.001\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\bin\Debug\prjLeerEscribirArchivo.pdb
+C:\Users\TEMP.LABORATORY.001\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.csprojResolveAssemblyReference.cache
+C:\Users\TEMP.LABORATORY.001\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.Form1.resources
+C:\Users\TEMP.LABORATORY.001\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.Properties.Resources.resources
+C:\Users\TEMP.LABORATORY.001\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.csproj.GenerateResource.Cache
+C:\Users\jvaldez.LABORATORY\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\bin\Debug\prjLeerEscribirArchivo.exe.config
+C:\Users\jvaldez.LABORATORY\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.exe
+C:\Users\jvaldez.LABORATORY\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.pdb
+C:\Users\jvaldez.LABORATORY\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\bin\Debug\prjLeerEscribirArchivo.exe
+C:\Users\jvaldez.LABORATORY\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\bin\Debug\prjLeerEscribirArchivo.pdb
+C:\Users\jvaldez.LABORATORY\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.csprojResolveAssemblyReference.cache
+C:\Users\jvaldez.LABORATORY\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.Form1.resources
+C:\Users\jvaldez.LABORATORY\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.Properties.Resources.resources
+C:\Users\jvaldez.LABORATORY\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.csproj.GenerateResource.Cache
+C:\Users\vielk\OneDrive\Desktop\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.exe
+C:\Users\vielk\OneDrive\Desktop\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.pdb
