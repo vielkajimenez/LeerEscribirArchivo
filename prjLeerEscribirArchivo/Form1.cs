@@ -7,7 +7,7 @@ namespace prjLeerEscribirArchivo
 {
     public partial class Form1 : Form
     {
-        string fileName = "d:\\Estudiantes.txt";
+        string fileName = @"D:\\Vielka\\Unapec\\ISO810 - integracionApp\\fileTransferExampleIso810.txt\";
            
         public Form1()
         {
@@ -62,19 +62,24 @@ namespace prjLeerEscribirArchivo
             string line;
             DataTable dt = new DataTable();
             dt.Clear();
-            dt.Columns.Add("Matricula");
-            dt.Columns.Add("Nombre");
-            dt.Columns.Add("Carrera");
-                       
+            dt.Columns.Add("Tipo Registro");
+            dt.Columns.Add("Cedula Empleado");
+            dt.Columns.Add("Salario Cotizable");
+            dt.Columns.Add("Tipo Movimiento");
+            dt.Columns.Add("Fecha Movimiento");
+
             // lee linea a linea 
-            System.IO.StreamReader file = new System.IO.StreamReader("d:\\Estudiantes.txt");
+            System.IO.StreamReader file = new System.IO.StreamReader(@"D:\\Vielka\\Unapec\\ISO810 - integracionApp\\fileTransferExampleIso810.txt\");
             while ((line = file.ReadLine()) != null)
             {
-                string[] registro = line.Split(',');
+                string[] registro = line.Split('|');
                 DataRow fila = dt.NewRow();
-                fila["Matricula"] = registro[0];
-                fila["Nombre"] = registro[1];
-                fila["Carrera"] = registro[2];
+                fila["Tipo Registro"] = registro[0];
+                fila["Cedula Empleado"] = registro[1];
+                fila["Salario Cotizable"] = registro[2];
+                fila["Tipo Movimiento"] = registro[3];
+                fila["Fecha Movimiento"] = registro[4];
+
                 dt.Rows.Add(fila);
             }
 
@@ -93,8 +98,11 @@ namespace prjLeerEscribirArchivo
 
         private void button1_Click(object sender, EventArgs e)
         {
-            writeFileLine("2001-0514,Hector Perez,ISO");
-            writeFileLine("2001-0517,Ana Mendez,ISC");
+            writeFileLine("D|00123456789|25000.00|C|04/09/2025");
+            writeFileLine("D|00234567890|35000.00|V|05/09/2025");
+            writeFileLine("D|00345678901|45000.00|C|06/09/2025");
+            writeFileLine("D|00345678901|45000.00|C|06/09/2025");
+           
             MessageBox.Show("Archivo generado con exito");
         }
 

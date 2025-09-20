@@ -27,3 +27,14 @@ C:\Users\jvaldez.LABORATORY\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArch
 C:\Users\jvaldez.LABORATORY\Downloads\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.csproj.GenerateResource.Cache
 C:\Users\vielk\OneDrive\Desktop\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.exe
 C:\Users\vielk\OneDrive\Desktop\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.pdb
+D:\Vielka\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\bin\Debug\prjLeerEscribirArchivo.exe.config
+D:\Vielka\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\bin\Debug\prjLeerEscribirArchivo.exe
+D:\Vielka\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\bin\Debug\prjLeerEscribirArchivo.pdb
+D:\Vielka\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.csproj.AssemblyReference.cache
+D:\Vielka\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.exe.config
+D:\Vielka\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.Form1.resources
+D:\Vielka\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.Properties.Resources.resources
+D:\Vielka\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.csproj.GenerateResource.cache
+D:\Vielka\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.csproj.CoreCompileInputs.cache
+D:\Vielka\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.exe
+D:\Vielka\Unapec\ISO810 - integracionApp\prjLeerEscribirArchivo\prjLeerEscribirArchivo\prjLeerEscribirArchivo\obj\Debug\prjLeerEscribirArchivo.pdb
