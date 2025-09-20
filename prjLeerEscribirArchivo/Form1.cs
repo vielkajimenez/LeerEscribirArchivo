@@ -1,7 +1,7 @@
 ﻿using System;
+using System.Data;
 using System.IO;
 using System.Windows.Forms;
-using System.Data;
   
 namespace prjLeerEscribirArchivo
 {
@@ -60,6 +60,11 @@ namespace prjLeerEscribirArchivo
         private void cmdLlenarGrid_Click(object sender, EventArgs e)
         {
             string line;
+            DataTable dtEncabezado = new DataTable();
+            dtEncabezado.Columns.Add("Tipo Registro");
+            dtEncabezado.Columns.Add("RNC empresa");
+            dtEncabezado.Columns.Add("Fecha Proceso");
+
             DataTable dt = new DataTable();
             dt.Clear();
             dt.Columns.Add("Tipo Registro");
@@ -68,24 +73,65 @@ namespace prjLeerEscribirArchivo
             dt.Columns.Add("Tipo Movimiento");
             dt.Columns.Add("Fecha Movimiento");
 
+            DataTable dtSumario = new DataTable();
+            dtSumario.Columns.Add("Tipo Registro");
+            dtSumario.Columns.Add("Total Empleados");
+            dtSumario.Columns.Add("Total Cotizable");
+
+
             // lee linea a linea 
             System.IO.StreamReader file = new System.IO.StreamReader(@"D:\\Vielka\\Unapec\\ISO810 - integracionApp\\fileTransferExampleIso810.txt\");
             while ((line = file.ReadLine()) != null)
             {
                 string[] registro = line.Split('|');
-                DataRow fila = dt.NewRow();
-                fila["Tipo Registro"] = registro[0];
-                fila["Cedula Empleado"] = registro[1];
-                fila["Salario Cotizable"] = registro[2];
-                fila["Tipo Movimiento"] = registro[3];
-                fila["Fecha Movimiento"] = registro[4];
+                //DataRow fila = dt.NewRow();
+                //fila["Tipo Registro"] = registro[0];
+                //fila["Cedula Empleado"] = registro[1];
+                //fila["Salario Cotizable"] = registro[2];
+                //fila["Tipo Movimiento"] = registro[3];
+                //fila["Fecha Movimiento"] = registro[4];
+                //dt.Rows.Add(fila);
 
-                dt.Rows.Add(fila);
+                if (registro[0] == "E")   // ENCABEZADO
+                {
+                    DataRow fila = dtEncabezado.NewRow();
+                    fila["Tipo Registro"] = registro[0];
+                    fila["RNC empresa"] = registro[1];
+                    fila["Fecha Proceso"] = registro[2];
+                    dtEncabezado.Rows.Add(fila);
+                }
+                else if (registro[0] == "D")   // DETALLE
+                {
+                    DataRow fila = dt.NewRow();
+                    fila["Tipo Registro"] = registro[0];
+                    fila["Cedula Empleado"] = registro[1];
+                    fila["Salario Cotizable"] = registro[2];
+                    fila["Tipo Movimiento"] = registro[3];
+                    fila["Fecha Movimiento"] = registro[4];
+                    dt.Rows.Add(fila);
+                }
+                else if (registro[0] == "S")   // SUMARIO
+                {
+                    DataRow fila = dtSumario.NewRow();
+                    fila["Tipo Registro"] = registro[0];
+                    fila["Total Empleados"] = registro[1];
+                    fila["Total Cotizable"] = registro[2];
+                    dtSumario.Rows.Add(fila);
+                }
             }
 
             file.Close();
+            //dataGridView1.DataSource = dt;
+            //dataGridView1.Refresh();
+            // ASIGNAR A LOS GRIDS
+            dataGridViewEncabezado.DataSource = dtEncabezado;
             dataGridView1.DataSource = dt;
+            dataGridViewSumario.DataSource = dtSumario;
+
+            // REFRESCAR
+            dataGridViewEncabezado.Refresh();
             dataGridView1.Refresh();
+            dataGridViewSumario.Refresh();
         }
 
         private void writeFileLine(string pLine)

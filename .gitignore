@@ -1,0 +1,32 @@
+@'
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug*/
+[Rr]elease*/
+x64/
+x86/
+[Aa]rtifacts/
+
+# NuGet
+*.nupkg
+packages/
+*.snupkg
+
+# Others
+*.log
+*.cache
+*.ide/
+*.tmp
+*.opensdf
+*.sdf
+*.db
+'@ | Out-File -Encoding utf8 .gitignore
